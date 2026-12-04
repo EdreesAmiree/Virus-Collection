@@ -29,7 +29,7 @@ This repository brings together multiple standalone `.bat` scripts, each impleme
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Virus-Collection.git
+   git clone https://github.com/EdreesAmiree/Virus-Collection.git
    ```
 
 2. Navigate to the repository:
