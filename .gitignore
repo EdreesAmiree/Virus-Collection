@@ -1,0 +1,35 @@
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*.swo
+~$*
+
+# Logs
+*.log
+logs/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.cache
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Backup and generated files
+*.backup
+*.orig
